@@ -5,9 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>RP Borracharia Móvel 24h</title>
+    <title>RP Borracharia Móvel 24h | São José do Rio Preto</title>
 
-    <!-- Google Tag Manager -->
+    <meta name="description" content="Pneu furado? A RP Borracharia Móvel atende 24 horas em São José do Rio Preto e região. Conserto de pneus, troca de estepe e câmara de ar. Atendimento no local.">
+
+    <meta name="theme-color" content="#080808">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- GOOGLE TAG MANAGER -->
     <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -15,126 +23,838 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-N7MT4Q5L');
     </script>
-    <!-- Fim Google Tag Manager -->
+    <!-- FIM GOOGLE TAG MANAGER -->
 
     <style>
         * {
+            margin: 0;
+            padding: 0;
             box-sizing: border-box;
         }
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #111;
-            color: white;
-            text-align: center;
+        :root {
+            --black: #080808;
+            --dark: #111111;
+            --yellow: #facc15;
+            --white: #ffffff;
+            --gray: #bdbdbd;
         }
 
-        header {
-            padding: 50px 20px;
-            min-height: 100vh;
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* TOPO */
+
+        .topbar {
+            background: #050505;
+            border-bottom: 1px solid #292929;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav {
             display: flex;
-            flex-direction: column;
-            justify-content: center;
+            justify-content: space-between;
             align-items: center;
+            gap: 15px;
+        }
+
+        .logo {
+            color: var(--yellow);
+            font-size: 21px;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .nav-btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 800;
+            color: #000;
+        }
+
+        .nav-whatsapp {
+            background: #25d366;
+        }
+
+        .nav-call {
+            background: var(--yellow);
+        }
+
+        /* BOTÕES */
+
+        .btn {
+            display: inline-block;
+            padding: 16px 23px;
+            border-radius: 7px;
+            font-weight: 800;
+            font-size: 14px;
+            text-align: center;
+            transition: .2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: #061b0d;
+        }
+
+        .btn-call {
+            background: var(--yellow);
+            color: #080808;
+        }
+
+        /* CAPA */
+
+        .hero {
+            min-height: 590px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg, rgba(0,0,0,.97), rgba(0,0,0,.78), rgba(0,0,0,.40)),
+                url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1800&q=85')
+                center/cover no-repeat;
+            border-bottom: 3px solid var(--yellow);
+        }
+
+        .hero-content {
+            max-width: 700px;
+            padding: 75px 0;
+        }
+
+        .hero-label {
+            color: var(--yellow);
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
         }
 
         h1 {
-            margin: 5px 0;
-            font-size: 34px;
+            font-size: clamp(35px, 5vw, 58px);
+            font-weight: 900;
+            line-height: 1.12;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: var(--yellow);
+        }
+
+        .hero-text {
+            color: #e0e0e0;
+            font-size: 17px;
+            max-width: 600px;
+            margin-bottom: 25px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .hero-info {
+            margin-top: 28px;
+            color: #ddd;
+            font-size: 13px;
+        }
+
+        /* FAIXA */
+
+        .info-bar {
+            background: #171717;
+            border-bottom: 1px solid #292929;
+            padding: 22px 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .info-item strong {
+            color: var(--yellow);
+            display: block;
+            font-size: 15px;
+        }
+
+        .info-item span {
+            font-size: 12px;
+            color: #bbb;
+        }
+
+        /* SEÇÕES */
+
+        section {
+            padding: 85px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title small {
+            color: var(--yellow);
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        .section-title h2 {
+            font-size: clamp(27px, 4vw, 38px);
+            margin-top: 8px;
             font-weight: 900;
         }
 
-        .sub {
-            font-size: 20px;
-            margin: 10px 0;
-        }
-
-        .highlight {
-            color: #facc15;
-            margin: 15px 0;
-            font-size: 18px;
-            font-weight: bold;
-        }
-
-        .btn {
-            display: block;
-            width: 100%;
-            max-width: 360px;
-            padding: 18px 20px;
-            margin: 12px auto;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 19px;
-            color: white;
-        }
-
-        .whatsapp {
-            background: #25D366;
-        }
-
-        .call {
-            background: #e87500;
-        }
-
-        .prova {
-            margin-top: 30px;
+        .section-title p {
+            color: var(--gray);
+            margin-top: 12px;
             font-size: 14px;
-            color: #94a3b8;
         }
+
+        /* SERVIÇOS */
+
+        .services {
+            background: #0d0d0d;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #171717;
+            border: 1px solid #303030;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--yellow);
+            transform: translateY(-5px);
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .service-content {
+            padding: 25px;
+        }
+
+        .service-number {
+            color: var(--yellow);
+            font-size: 13px;
+            font-weight: 900;
+        }
+
+        .service-content h3 {
+            font-size: 19px;
+            margin: 8px 0 12px;
+        }
+
+        .service-content p {
+            color: #bbb;
+            font-size: 13px;
+        }
+
+        /* ATENDIMENTO */
+
+        .assistance {
+            background: #111;
+        }
+
+        .assistance-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .assistance-image img {
+            width: 100%;
+            height: 370px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #292929;
+        }
+
+        .assistance-text h2 {
+            font-size: 34px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .assistance-text h2 span {
+            color: var(--yellow);
+        }
+
+        .assistance-text p {
+            color: #bbb;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .check {
+            margin: 13px 0;
+            color: #eee;
+            font-size: 14px;
+        }
+
+        .check span {
+            color: var(--yellow);
+            font-weight: 900;
+            margin-right: 8px;
+        }
+
+        /* ÁREA */
+
+        .area {
+            background: #080808;
+            text-align: center;
+            border-top: 1px solid #282828;
+            border-bottom: 1px solid #282828;
+        }
+
+        .area h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .area h2 span {
+            color: var(--yellow);
+        }
+
+        .area p {
+            color: #bbb;
+            max-width: 700px;
+            margin: auto;
+            font-size: 14px;
+        }
+
+        /* CONTATO */
+
+        .contact {
+            background:
+                linear-gradient(rgba(0,0,0,.94), rgba(0,0,0,.96)),
+                url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80')
+                center/cover;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .contact h2 span {
+            color: var(--yellow);
+        }
+
+        .contact p {
+            color: #ccc;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .phone-number {
+            color: var(--yellow);
+            font-size: 22px;
+            font-weight: 900;
+            margin-top: 25px;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            background: #050505;
+            border-top: 1px solid #292929;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer strong {
+            color: var(--yellow);
+            font-size: 18px;
+        }
+
+        footer p {
+            color: #888;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        .mobile-warning {
+            margin-top: 15px;
+            color: #aaa;
+            font-size: 12px;
+        }
+
+        /* CELULAR */
+
+        @media(max-width: 768px) {
+
+            .topbar {
+                padding: 12px 0;
+            }
+
+            .logo {
+                font-size: 15px;
+            }
+
+            .nav-btn {
+                padding: 9px 10px;
+                font-size: 10px;
+            }
+
+            .nav {
+                gap: 8px;
+            }
+
+            .hero {
+                min-height: 550px;
+                background-position: 60% center;
+            }
+
+            .hero-content {
+                padding: 65px 0;
+            }
+
+            .hero-text {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 17px;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card img {
+                height: 230px;
+            }
+
+            .assistance-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .assistance-image img {
+                height: 260px;
+            }
+
+            .assistance-text h2 {
+                font-size: 28px;
+            }
+
+            .contact h2 {
+                font-size: 29px;
+            }
+        }
+
+        @media(max-width: 380px) {
+            .logo {
+                font-size: 13px;
+            }
+
+            .nav-btn {
+                padding: 8px;
+                font-size: 9px;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
-    <!-- Google Tag Manager (noscript) -->
+    <!-- GOOGLE TAG MANAGER NOSCRIPT -->
     <noscript>
         <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N7MT4Q5L"
-        height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        height="0" width="0"
+        style="display:none;visibility:hidden"></iframe>
     </noscript>
-    <!-- Fim Google Tag Manager (noscript) -->
 
-    <header>
+    <!-- CABEÇALHO -->
 
-        <h1>🚗 RP BORRACHARIA MÓVEL 24H</h1>
+    <div class="topbar">
+        <div class="container nav">
 
-        <p class="sub">São José do Rio Preto e região</p>
+            <div class="logo">
+                RP BORRACHARIA
+            </div>
 
-        <p class="highlight">
-            ⚡ SOCORRO 24H • RÁPIDO NO LOCAL
-        </p>
+            <div class="nav-buttons">
 
-        <div>
+                <a href="https://wa.me/5517992731579?text=Ol%C3%A1%21%20Vim%20pelo%20an%C3%BAncio%20e%20preciso%20de%20um%20atendimento%20urgente%20da%20RP%20Borracharia%20M%C3%B3vel%2024h."
+                   class="nav-btn nav-whatsapp">
+                    WHATSAPP
+                </a>
 
-            <!-- BOTÃO WHATSAPP -->
-            <a href="https://wa.me/5517992731579?text=Ol%C3%A1%21%20Vim%20pelo%20an%C3%BAncio%20e%20preciso%20de%20um%20atendimento%20urgente%20da%20RP%20Borracharia%20M%C3%B3vel%2024h."
-               class="btn whatsapp">
-                💬 CHAMAR NO WHATSAPP
-            </a>
+                <a href="tel:+5517992731579"
+                   class="nav-btn nav-call">
+                    LIGAR
+                </a>
 
-            <!-- BOTÃO LIGAÇÃO -->
-            <a href="tel:+5517992731579"
-               class="btn call">
-                📞 LIGAR AGORA
-            </a>
-
+            </div>
         </div>
+    </div>
 
-        <p class="highlight">
-            Pneu furado? A gente vai até você!
-        </p>
+    <!-- CAPA PRINCIPAL -->
 
-        <div class="prova">
-            ✔ Atendimento 24h &nbsp;
-            ✔ Chegamos rápido &nbsp;
-            ✔ Serviço no local &nbsp;
-            ✔ Preço justo
+    <header class="hero">
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    SOCORRO MÓVEL • ATENDIMENTO 24 HORAS
+                </div>
+
+                <h1>
+                    PNEU FURADO?<br>
+                    <span>A GENTE VAI ATÉ VOCÊ!</span>
+                </h1>
+
+                <p class="hero-text">
+                    Precisou de um borracheiro? A RP Borracharia Móvel
+                    atende em São José do Rio Preto e região.
+                    Estamos prontos para ajudar onde você estiver.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="https://wa.me/5517992731579?text=Ol%C3%A1%21%20Vim%20pelo%20an%C3%BAncio%20e%20preciso%20de%20um%20atendimento%20urgente%20da%20RP%20Borracharia%20M%C3%B3vel%2024h."
+                       class="btn btn-whatsapp">
+                        WHATSAPP - SOLICITAR SOCORRO
+                    </a>
+
+                    <a href="tel:+5517992731579"
+                       class="btn btn-call">
+                        LIGAR AGORA
+                    </a>
+
+                </div>
+
+                <div class="hero-info">
+                    Atendimento na rua, em casa ou na estrada.
+                </div>
+
+            </div>
         </div>
-
     </header>
+
+    <!-- INFORMAÇÕES -->
+
+    <div class="info-bar">
+        <div class="container info-grid">
+
+            <div class="info-item">
+                <strong>24 HORAS</strong>
+                <span>Socorro móvel</span>
+            </div>
+
+            <div class="info-item">
+                <strong>CARRO E MOTO</strong>
+                <span>Serviços de borracharia</span>
+            </div>
+
+            <div class="info-item">
+                <strong>RIO PRETO E REGIÃO</strong>
+                <span>Atendimento no local</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SERVIÇOS -->
+
+    <section class="services" id="servicos">
+
+        <div class="container">
+
+            <div class="section-title">
+                <small>O QUE FAZEMOS</small>
+                <h2>NOSSOS SERVIÇOS</h2>
+                <p>Conheça os serviços da RP Borracharia Móvel.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- SERVIÇO 1 -->
+
+                <article class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85"
+                        alt="Conserto e manutenção de pneu de carro">
+
+                    <div class="service-content">
+
+                        <div class="service-number">01 / CARRO E MOTO</div>
+
+                        <h3>Conserto de Pneus</h3>
+
+                        <p>
+                            Atendimento para pneus furados.
+                            Vamos até o local onde seu veículo estiver
+                            para realizar o serviço.
+                        </p>
+
+                    </div>
+                </article>
+
+                <!-- SERVIÇO 2 -->
+
+                <article class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85"
+                        alt="Carro para atendimento de troca de estepe">
+
+                    <div class="service-content">
+
+                        <div class="service-number">02 / AUTOMÓVEIS</div>
+
+                        <h3>Troca de Estepe</h3>
+
+                        <p>
+                            Está com o pneu furado e precisa colocar
+                            o estepe? Realizamos a troca no local
+                            onde seu carro estiver.
+                        </p>
+
+                    </div>
+                </article>
+
+                <!-- SERVIÇO 3 -->
+
+                <article class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=85"
+                        alt="Motocicleta para serviço de câmara de ar">
+
+                    <div class="service-content">
+
+                        <div class="service-number">03 / MOTOCICLETAS</div>
+
+                        <h3>Troca de Câmara de Ar</h3>
+
+                        <p>
+                            Serviço de troca de câmara de ar
+                            para motocicletas, com atendimento
+                            de socorro móvel.
+                        </p>
+
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ATENDIMENTO -->
+
+    <section class="assistance">
+
+        <div class="container assistance-grid">
+
+            <div class="assistance-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?auto=format&fit=crop&w=1000&q=85"
+                    alt="Veículo em atendimento automotivo">
+
+            </div>
+
+            <div class="assistance-text">
+
+                <h2>
+                    SOCORRO MÓVEL
+                    <span>24 HORAS</span>
+                </h2>
+
+                <p>
+                    Seu pneu apresentou problema?
+                    Entre em contato com a RP Borracharia Móvel.
+                    Nosso atendimento é realizado no local onde
+                    você estiver.
+                </p>
+
+                <div class="check">
+                    <span>✔</span> Atendimento na rua
+                </div>
+
+                <div class="check">
+                    <span>✔</span> Atendimento em residência
+                </div>
+
+                <div class="check">
+                    <span>✔</span> Atendimento na estrada
+                </div>
+
+                <div class="check">
+                    <span>✔</span> Carros e motocicletas
+                </div>
+
+                <br>
+
+                <a href="https://wa.me/5517992731579?text=Ol%C3%A1%21%20Vim%20pelo%20an%C3%BAncio%20e%20preciso%20de%20um%20atendimento%20urgente%20da%20RP%20Borracharia%20M%C3%B3vel%2024h."
+                   class="btn btn-whatsapp">
+                    CHAMAR NO WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- REGIÃO -->
+
+    <section class="area">
+
+        <div class="container">
+
+            <h2>
+                ATENDEMOS EM
+                <span>SÃO JOSÉ DO RIO PRETO</span>
+                E REGIÃO
+            </h2>
+
+            <p>
+                A RP Borracharia Móvel realiza atendimento
+                24 horas, levando o serviço de borracharia
+                até o local onde seu veículo estiver.
+            </p>
+
+            <p class="mobile-warning">
+                ATENDEMOS SOMENTE COM SOCORRO MÓVEL.
+                NÃO TEMOS ATENDIMENTO EM LOJA FÍSICA.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+
+    <section class="contact" id="contato">
+
+        <div class="container">
+
+            <h2>
+                PRECISOU DE SOCORRO?
+                <span>FALE CONOSCO!</span>
+            </h2>
+
+            <p>
+                Entre em contato com a RP Borracharia Móvel
+                e informe onde você está e qual serviço precisa.
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="https://wa.me/5517992731579?text=Ol%C3%A1%21%20Vim%20pelo%20an%C3%BAncio%20e%20preciso%20de%20um%20atendimento%20urgente%20da%20RP%20Borracharia%20M%C3%B3vel%2024h."
+                   class="btn btn-whatsapp">
+                    CHAMAR NO WHATSAPP
+                </a>
+
+                <a href="tel:+5517992731579"
+                   class="btn btn-call">
+                    LIGAR AGORA
+                </a>
+
+            </div>
+
+            <div class="phone-number">
+                (17) 99273-1579
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <strong>RP BORRACHARIA MÓVEL 24H</strong>
+
+        <p>
+            São José do Rio Preto e região.
+        </p>
+
+        <p>
+            Socorro móvel para carros e motocicletas.
+        </p>
+
+        <p>
+            © 2026 RP Borracharia Móvel. Todos os direitos reservados.
+        </p>
+
+    </footer>
 
 </body>
 </html>
 
 
+   
